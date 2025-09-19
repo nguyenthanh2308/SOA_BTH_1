@@ -1,0 +1,6 @@
+@BaiTH1_HostAddress = http://localhost:5048
+
+GET {{BaiTH1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
